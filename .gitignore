@@ -1,11 +1,7 @@
-# Only publish the production website and public repository metadata.
+# Public release repository. Private source lives separately.
 /*
+!/dist/
+!/dist/**
+!/README.md
 !/.gitignore
 !/.gitattributes
-!/README.md
-!/dist/
-
-/dist/*
-!/dist/index.html
-!/dist/app.js
-!/dist/style.css
